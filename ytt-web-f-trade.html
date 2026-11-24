@@ -1150,7 +1150,7 @@
     .fsearch-results .fs-top { display: flex; align-items: center; justify-content: space-between; gap: 0.6rem; }
     .fsearch-results b { font-size: 0.95rem; font-weight: 900; }
     /* 同じ名前の機能（時間足を変える など）が、スマホ版かPC版か分かるように、名前の前に小さな札を出す */
-    .fsearch-results .fs-name { display: inline-flex; align-items: center; gap: 0.4rem; min-width: 0; }
+    .fsearch-results .fs-name { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 0.25rem 0.4rem; min-width: 0; }
     .fsearch-results .fs-dev { flex: none; padding: 0.1rem 0.45rem; border-radius: 6px; font-size: 0.68rem; font-weight: 800; line-height: 1.4; }
     .fsearch-results .fs-dev.sp { background: #e0f2fe; color: #0369a1; }
     .fsearch-results .fs-dev.pc { background: #eef2ff; color: #3730a3; }
@@ -1263,6 +1263,13 @@
     .finit { display: inline-block; padding: 0.15rem 0.6rem; border-radius: 999px; background: #1e1b4b; color: #fff; font-size: 0.72rem; font-weight: 700; }
     .fcard-what { margin: 1rem 0 0; padding: 0; background: none; font-size: 1.02rem; line-height: 2.05; color: #374151; }
     @media (max-width: 600px) { .fcard-what { font-size: 0.95rem; line-height: 1.95; } }
+    .fprem, .fs-prem { display: inline-block; flex: none; padding: 0.15rem 0.6rem; border-radius: 999px; background: #fff; color: #5b21b6; font-size: 0.72rem; font-weight: 800; border: 1.5px solid #5b21b6; line-height: 1.4; text-decoration: none; white-space: nowrap; vertical-align: middle; }
+    .fprem { margin-left: 0.5rem; }
+    a.fprem:hover { background: #5b21b6; color: #fff; }
+    a.fprem:focus-visible { outline: 3px solid #a5b4fc; outline-offset: 2px; }
+    .fkome { display: block; margin-top: 0.35rem; font-size: 0.86em; color: #6b7280; }
+    .fs-word.fs-word-prem { border-color: #5b21b6; color: #5b21b6; }
+    .fs-word.fs-word-prem button { background: #5b21b6; }
     .fdraft { display: inline-block; padding: 0.15rem 0.6rem; border-radius: 999px; background: #fef3c7; color: #92400e; font-size: 0.72rem; font-weight: 800; border: 1px solid #f59e0b; }
     /* これから追加される機能につける札（安田さんが今週末リリース予定。airiさん 2026-09-16） */
     .fsoon { display: inline-block; margin-right: 0.4rem; padding: 0.14rem 0.6rem; border-radius: 4px; background: #1e1b4b; color: #fff; font-size: 0.72rem; font-weight: 800; }
@@ -2004,6 +2011,7 @@
         <li><a href="ytt-web-f-tools.html#heatmap">ヒートマップ</a></li>
         <li><a href="ytt-web-f-tools.html#news">ニュース</a></li>
         <li><a href="ytt-web-f-tools.html#takeprofit">利確速報</a></li>
+        <li><a href="ytt-web-f-tools.html#takeprofit-chart">利確をチャートに表示</a></li>
         <li class="toc-g"><p class="toc-group"><img src="img/dotline-yellow.png" alt="">6　モードと設定</p></li>
         <li><a href="ytt-web-f-settings.html#prop">プロップモード</a></li>
         <li><a href="ytt-web-f-settings.html#virtual">仮想残高モード</a></li>
@@ -2025,7 +2033,7 @@
     <h1 class="ytt-sp-hero-title">
         <span class="ytt-sp-title-line"><span class="line-text">注文・ロット・決済<span class="ytt-title-wave" aria-hidden="true"><img src="img/wave-yellow.png" alt=""></span></span></span>
     </h1>
-    <p class="fasof-date">最終更新：<b>2026年11月13日 17:45</b></p>
+    <p class="fasof-date">最終更新：<b>2026年11月24日 23:24</b></p>
     <p class="fasof-note">※ Web版YTTはアップデートが続いているため、<wbr>実際の画面と違うことがあります。</p>
     <p class="ytt-sp-hero-lead">エントリーと決済、ロットの決め方、<br>ポジションを持ったあとの自動処理です。</p>
     <nav class="fcat-nav" aria-label="使い方のページ">
@@ -2053,7 +2061,7 @@
         <article class="fcard has-media is-wide" id="order">
             <div class="fcard-top"><h3 class="fcard-name">成行注文</h3></div>
             <p class="fcard-what">いまの価格で、すぐに売買する注文です。ロット（注文の量）を決めて、買いなら「BUY」、売りなら「SELL」を押すだけでエントリーできます。</p>
-            <div class="fcard-grid"><div class="fcard-media"><figure class="fduo vduo"><div class="fduo-pc"><div class="wy-pc"><div class="wy-pc-screen"><span class="fvid-wrap"><video class="fvid-video" src="img/webytt/feat/feat-order.mp4" poster="img/webytt/feat/feat-order.jpg" muted loop playsinline preload="none" aria-label="PCの動画：成行注文（声なし）"></video></span></div><img class="fvmark" src="img/hand-play.svg" alt="" aria-hidden="true" width="62" height="62"><div class="wy-pc-base" aria-hidden="true"></div></div></div><div class="fduo-sp"><div class="fd-phone"><span class="fvid-wrap"><video class="fvid-video" src="img/webytt/feat/feat-order-sp.mp4" poster="img/webytt/feat/feat-order-sp.jpg" muted loop playsinline preload="none" aria-label="スマホの動画：成行注文（声なし）"></video></span></div></div><figcaption class="fvid-cap">PCとスマホの動画　タップで拡大</figcaption></figure></div><div class="fcard-side"><fieldset class="fcol is-steps"><legend class="fsub">使い方</legend><ol class="fsteps"><li>「成行」を開く（PCは右のパネル、スマホは右上のボタン）</li><li>ロットを決める（PCは数字を打ち込むか、下の ±0.01〜1 のボタン。スマホは ∧ ∨ のボタンか、数字をタップして入力）</li><li>買いなら「BUY」、売りなら「SELL」を押す</li><li>確認の画面が出たら、赤い（青い）ボタンで発注する</li></ol></fieldset><fieldset class="fcol is-notes"><legend class="fsub">ポイント</legend><ul class="fnotes"><li>LOTの欄の数字が、そのまま注文されるロットです</li><li><small>iPhoneでキーボードが出ないときは、ロットの数字をタップして選んだあと、そこを少し長押しするようにしっかり触ると出てきます</small></li><li>確認の画面には、方向・数量・SLまでの幅・想定損失が出ます。<b>押した瞬間に約定し、取り消せません</b></li></ul><details class="fnotes-more"><summary><span class="fnm-t">もっと見る（4）</span></summary><ul class="fnotes"><li>確認の画面を出さずに、押した瞬間に発注することもできます（右下の歯車（スマホは下のメニューの「設定」）を押し、「一般」の「決済関連」 の「成行エントリーで確認表示」をオフ）</li><li>ロットは「<a href="#lot">ロットの決め方</a>」の設定で、自動で計算させることもできます</li><li>持ったポジションは「全決済」「1/2決済」か、下のメニューの「ポジション」の一覧にある「決済」で決済できます</li><li>この注文でつくのはSLだけで、TPはつきません（RR比固定がオンのときを除く）。TPも置きたいときは「<a href="ytt-web-f-scenario.html#scenario">シナリオ</a>」を使います</li></ul></details></fieldset></div></div>
+            <div class="fcard-grid"><div class="fcard-media"><figure class="fduo vduo"><div class="fduo-pc"><div class="wy-pc"><div class="wy-pc-screen"><span class="fvid-wrap"><video class="fvid-video" src="img/webytt/feat/feat-order.mp4" poster="img/webytt/feat/feat-order.jpg" muted loop playsinline preload="none" aria-label="PCの動画：成行注文（声なし）"></video></span></div><img class="fvmark" src="img/hand-play.svg" alt="" aria-hidden="true" width="62" height="62"><div class="wy-pc-base" aria-hidden="true"></div></div></div><div class="fduo-sp"><div class="fd-phone"><span class="fvid-wrap"><video class="fvid-video" src="img/webytt/feat/feat-order-sp.mp4" poster="img/webytt/feat/feat-order-sp.jpg" muted loop playsinline preload="none" aria-label="スマホの動画：成行注文（声なし）"></video></span></div></div><figcaption class="fvid-cap">PCとスマホの動画　タップで拡大</figcaption></figure></div><div class="fcard-side"><fieldset class="fcol is-steps"><legend class="fsub">使い方</legend><ol class="fsteps"><li>「成行」を開く（PCは右のパネル、スマホは右上のボタン）</li><li>ロットを決める（PCは数字を打ち込むか、下の ±0.01〜1 のボタン。スマホは ∧ ∨ のボタンか、数字をタップして入力）</li><li>買いなら「BUY」、売りなら「SELL」を押す</li><li>確認の画面が出たら、赤い（青い）ボタンで発注する</li></ol></fieldset><fieldset class="fcol is-notes"><legend class="fsub">ポイント</legend><ul class="fnotes"><li>LOTの欄の数字が、そのまま注文されるロットです</li><li><small>iPhoneでキーボードが出ないときは、ロットの数字をタップして選んだあと、そこを少し長押しするようにしっかり触ると出てきます</small></li><li>確認の画面には、方向・数量・SLまでの幅・想定損失が出ます。<b>押した瞬間に約定し、取り消せません</b></li></ul><details class="fnotes-more"><summary><span class="fnm-t">もっと見る（4）</span></summary><ul class="fnotes"><li>確認の画面を出さずに、押した瞬間に発注することもできます（右下の歯車（スマホは下のメニューの「設定」）を押し、「一般」の「決済関連」 の「成行エントリーで確認表示」をオフ）</li><li>ロットは「<a href="#lot">ロットの決め方</a>」の設定で、自動で計算させることもできます</li><li>持ったポジションは「全決済」「1/2決済」か、下のメニューの「ポジション」の一覧にある「決済」で決済できます</li><li>この注文でつくのはSLだけで、TPはつきません（RR比固定がオンのときを除く）。確認の画面でSLが「なし」と出ているときは、SLもつきません。TPも置きたいときは「<a href="ytt-web-f-scenario.html#scenario">シナリオ</a>」を使います</li></ul></details></fieldset></div></div>
         </article>
         <article class="fcard has-media is-wide" id="close">
             <div class="fcard-top"><h3 class="fcard-name">全決済・1/2決済</h3></div>
@@ -2689,7 +2697,7 @@ function fvidLoopUI(video, wrap, withBar) {
   });
 })();
 </script>
-<script src="js/ytt-web-search.js?v=829b3617" defer></script>
+<script src="js/ytt-web-search.js?v=7839c034" defer></script>
 <script>
 /* 手書き風のクレヨン線（ytt-web-setup.html のスクショの枠と同じ描き方）。build-guide.js がページの最後に入れる
    ・スクショ（.fduo.fimg-only > img）：画像を span.gframe で包み、グレーの線で囲む（線の形は画像ごとに固定＝リサイズしても同じ）

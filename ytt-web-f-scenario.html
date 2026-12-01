@@ -1991,6 +1991,7 @@
         <li><a href="#be-line">建値</a></li>
         <li><a href="#trail-line">トレイル</a></li>
         <li><a href="#half-line">1/2決済</a></li>
+        <li><a href="#time-line">時間決済</a></li>
         <li><a href="#order-ops">注文操作</a></li>
         <li class="toc-g"><p class="toc-group"><img src="img/dotline-yellow.png" alt="">4　チャートの表示</p></li>
         <li><a href="ytt-web-f-chart.html#autoline">オートライン</a></li>
@@ -2033,7 +2034,7 @@
     <h1 class="ytt-sp-hero-title">
         <span class="ytt-sp-title-line"><span class="line-text">シナリオ・予約注文<span class="ytt-title-wave" aria-hidden="true"><img src="img/wave-yellow.png" alt=""></span></span></span>
     </h1>
-    <p class="fasof-date">最終更新：<b>2026年11月24日 23:24</b></p>
+    <p class="fasof-date">最終更新：<b>2026年12月1日 17:43</b></p>
     <p class="fasof-note">※ Web版YTTはアップデートが続いているため、<wbr>実際の画面と違うことがあります。</p>
     <p class="ytt-sp-hero-lead">「こう動いたら、こうする」を先に決めておく機能です。<br>チャートを見ていない時間も、決めたとおりに注文できます。</p>
     <nav class="fcat-nav" aria-label="使い方のページ">
@@ -2138,9 +2139,9 @@
         <article class="fcard has-media is-side" id="conditions" style="--mw:400px">
             <div class="fcard-top"><h3 class="fcard-name">条件付け</h3></div>
             <div class="fcard-grid">
-                <div class="fcard-media"><figure class="fduo fimg-only"><img src="img/webytt/feat/feat-conditions.jpg" alt="シナリオの「条件付け」を開いたところ。押し目・崩壊・建値・トレイル・1/2決済・追加ポジが並ぶ" loading="lazy" style="max-width:360px"><figcaption class="fvid-cap">シナリオの「条件付け」を開いたところ（スマホでも同じ見え方です）　タップで拡大</figcaption></figure></div>
+                <div class="fcard-media"><figure class="fduo fimg-only"><img src="img/webytt/feat/feat-conditions-v2.jpg" alt="シナリオの「条件付け」を開いたところ。押し目・崩壊・建値・トレイル・1/2決済・時間決済・追加ポジが並ぶ" loading="lazy" style="max-width:360px"><figcaption class="fvid-cap">シナリオの「条件付け」を開いたところ（スマホでも同じ見え方です）　タップで拡大</figcaption></figure></div>
                 <div class="fcard-head"><p class="fcard-what">シナリオに、エントリーの前やエントリーしたあとの「決まりごと」を追加する機能です。追加した決まりごとはチャートに線で表示され、価格がその線まで来ると、決めておいた動き（ポジションの追加、建値への移動など）を自動で行います。</p></div>
-                <div class="fcard-side"><fieldset class="fcol is-steps"><legend class="fsub">使い方</legend><ol class="fsteps"><li>「ロングシナリオ」か「ショートシナリオ」を押して、TPとSLの位置を決める</li><li>シナリオの中の「条件付け」を開く</li><li>使いたい項目の ＋ を押す</li><li>チャートに出た線を動かして、位置を決める</li></ol></fieldset><fieldset class="fcol is-notes"><legend class="fsub">ポイント</legend><ul class="fnotes"><li><b>押し目</b>：いったん押し目の線まで来てから、予約の価格でエントリーする（予約のときだけ）</li><li><b>崩壊</b>：予約中に、この価格まで来たらシナリオを取りやめる</li><li><b>建値</b>：この価格まで来たら、SLを建値に動かす</li></ul><details class="fnotes-more"><summary><span class="fnm-t">もっと見る（3）</span></summary><ul class="fnotes"><li><b>トレイル</b>：この価格まで来たら、SLが利益の方向についていく</li><li><b>1/2決済</b>：この価格まで来たら、半分だけ決済する</li><li><b>追加ポジ</b>：この価格まで来たら、ポジションを追加する</li></ul></details></fieldset></div>
+                <div class="fcard-side"><fieldset class="fcol is-steps"><legend class="fsub">使い方</legend><ol class="fsteps"><li>「ロングシナリオ」か「ショートシナリオ」を押して、TPとSLの位置を決める</li><li>シナリオの中の「条件付け」を開く</li><li>使いたい項目の ＋ を押す</li><li>チャートに出た線を動かして、位置を決める</li></ol></fieldset><fieldset class="fcol is-notes"><legend class="fsub">ポイント</legend><ul class="fnotes"><li><b>押し目</b>：いったん押し目の線まで来てから、予約の価格でエントリーする（予約のときだけ）</li><li><b>崩壊</b>：予約中に、この価格まで来たらシナリオを取りやめる</li><li><b>建値</b>：この価格まで来たら、SLを建値に動かす</li></ul><details class="fnotes-more"><summary><span class="fnm-t">もっと見る（4）</span></summary><ul class="fnotes"><li><b>トレイル</b>：この価格まで来たら、SLが利益の方向についていく</li><li><b>1/2決済</b>：この価格まで来たら、半分だけ決済する</li><li><b>時間決済</b>：決めた時刻になったら、決済する</li><li><b>追加ポジ</b>：この価格まで来たら、ポジションを追加する</li></ul></details></fieldset></div>
             </div>
         </article>
         <article class="fcard has-media is-wide" id="addpos">
@@ -2173,6 +2174,11 @@
             <p class="fcard-what">エントリーしたあと、価格がこの線まで来たら、ポジションの半分を自動で決済する機能です。利益の一部を先に確定させて、残りで利益を伸ばせます。</p>
             <div class="fcard-grid"><div class="fcard-media"><figure class="fduo vduo"><div class="fduo-pc"><div class="wy-pc"><div class="wy-pc-screen"><span class="fvid-wrap"><video class="fvid-video" src="img/webytt/feat/feat-half.mp4" poster="img/webytt/feat/feat-half.jpg" muted loop playsinline preload="none" aria-label="PCの動画：1/2決済（声なし）"></video></span></div><img class="fvmark" src="img/hand-play.svg" alt="" aria-hidden="true" width="62" height="62"><div class="wy-pc-base" aria-hidden="true"></div></div></div><div class="fduo-sp"><div class="fd-phone"><span class="fvid-wrap"><video class="fvid-video" src="img/webytt/feat/feat-half-sp.mp4" poster="img/webytt/feat/feat-half-sp.jpg" muted loop playsinline preload="none" aria-label="スマホの動画：1/2決済（声なし）"></video></span></div></div><figcaption class="fvid-cap">PCとスマホの動画　タップで拡大</figcaption></figure></div><div class="fcard-side"><fieldset class="fcol is-steps"><legend class="fsub">使い方</legend><ol class="fsteps"><li>「条件付け」の「1/2決済」の ＋ を押す</li><li>チャートに出た線を、半分決済したい価格まで動かす</li><li>「ここで SELL」（買いなら BUY）を押してエントリーする。線はそのまま残ります</li></ol></fieldset><fieldset class="fcol is-notes"><legend class="fsub">ポイント</legend><ul class="fnotes"><li>線は1本です</li><li>価格が線に来ると、ポジションのロットの半分が決済されます。<b>決済されたときは、通知が届きます</b>（届き先は口座の種類で決まります。<a href="ytt-web-f-basic.html#push-notify">スマホに通知を届ける設定</a>）</li></ul></fieldset></div></div>
         </article>
+        <article class="fcard has-media is-wide" id="time-line">
+            <div class="fcard-top"><h3 class="fcard-name">時間決済</h3></div>
+            <p class="fcard-what">決めた時刻になったら、ポジションを自動で決済する機能です。経済指標の前や、スプレッドが広がりやすい早朝の前に、決済しておきたいときに使います。</p>
+            <div class="fcard-grid"><div class="fcard-media"><figure class="fduo vduo"><div class="fduo-pc"><div class="wy-pc"><div class="wy-pc-screen"><span class="fvid-wrap"><video class="fvid-video" src="img/webytt/feat/feat-timeline.mp4" poster="img/webytt/feat/feat-timeline.jpg" muted loop playsinline preload="none" aria-label="PCの動画：時間決済（声なし）"></video></span></div><img class="fvmark" src="img/hand-play.svg" alt="" aria-hidden="true" width="62" height="62"><div class="wy-pc-base" aria-hidden="true"></div></div></div><div class="fduo-sp"><div class="fd-phone"><span class="fvid-wrap"><video class="fvid-video" src="img/webytt/feat/feat-timeline-sp.mp4" poster="img/webytt/feat/feat-timeline-sp.jpg" muted loop playsinline preload="none" aria-label="スマホの動画：時間決済（声なし）"></video></span></div></div><figcaption class="fvid-cap">PCとスマホの動画　タップで拡大</figcaption></figure></div><div class="fcard-side"><fieldset class="fcol is-steps"><legend class="fsub">使い方</legend><ol class="fsteps"><li>「条件付け」の「時間決済」の ＋ を押す</li><li>チャートに出た縦の線を、決済したい時刻まで左右に動かす</li><li>「ここで SELL」（買いなら BUY）を押してエントリーする。線はそのまま残ります</li></ol></fieldset><fieldset class="fcol is-notes"><legend class="fsub">ポイント</legend><ul class="fnotes"><li>動画は、エントリーしたあとに<a href="#order-ops">注文操作</a>の「時間決済」をオンにして足すところです。線を動かしたあとは「変更を確定」を押します</li><li>最初は、表示している時間足の10本先に置かれます（10本先が30分より近いときは、30分以上先になります）</li><li>決済する時刻は、「時間決済」の横に「月/日 時:分」で出ます</li></ul><details class="fnotes-more"><summary><span class="fnm-t">もっと見る（1）</span></summary><ul class="fnotes"><li>線はいらなければ、チップの × で消せます</li></ul></details></fieldset></div></div>
+        </article>
     </div>
 </section>
 
@@ -2195,7 +2201,7 @@
         <article class="fcard has-media is-wide" id="order-ops">
             <div class="fcard-top"><h3 class="fcard-name">注文操作</h3></div>
             <p class="fcard-what">エントリーしたあとのポジションに、あとから決済のしかたを追加できる機能です。条件付けを入れずにエントリーしたときも、ここから追加できます。</p>
-            <div class="fcard-grid"><div class="fcard-media"><figure class="fduo vduo"><div class="fduo-pc"><div class="wy-pc"><div class="wy-pc-screen"><span class="fvid-wrap"><video class="fvid-video" src="img/webytt/feat/feat-orderops.mp4" poster="img/webytt/feat/feat-orderops.jpg" muted loop playsinline preload="none" aria-label="PCの動画：注文操作（声なし）"></video></span></div><img class="fvmark" src="img/hand-play.svg" alt="" aria-hidden="true" width="62" height="62"><div class="wy-pc-base" aria-hidden="true"></div></div></div><div class="fduo-sp"><div class="fd-phone"><span class="fvid-wrap"><video class="fvid-video" src="img/webytt/feat/feat-orderops-sp.mp4" poster="img/webytt/feat/feat-orderops-sp.jpg" muted loop playsinline preload="none" aria-label="スマホの動画：注文操作（声なし）"></video></span></div></div><figcaption class="fvid-cap">PCとスマホの動画　タップで拡大</figcaption></figure></div><div class="fcard-side"><fieldset class="fcol is-steps"><legend class="fsub">使い方</legend><ol class="fsteps"><li>エントリーして、ポジションを持つ</li><li>「注文操作」を開く（PCは右のパネル、スマホはチャートの下）</li><li>「トレイルライン」「建値設置」「1/2決済」から、使いたいものをオンにする</li><li>チャートに出た線を、置きたい価格まで動かす</li></ol></fieldset><fieldset class="fcol is-notes"><legend class="fsub">ポイント</legend><ul class="fnotes"><li>ポジションを持っているときに使う機能です（動画は、エントリーするところから始まります）</li><li>オンにすると「設置済み」と出て、チャートに線が出ます（条件付けと同じ線です）。価格が線に来て、SLが動いたり半分決済されたりすると、通知が届きます</li><li>チャートに「〇〇 注文操作ライン」の小さな画面が出るので、そこで価格を打ち直して「変更を確定」もできます</li></ul><details class="fnotes-more"><summary><span class="fnm-t">もっと見る（1）</span></summary><ul class="fnotes"><li><b>決済ラインを一括で動かす</b>：TPとSLをまとめて移動できます</li></ul></details></fieldset></div></div>
+            <div class="fcard-grid"><div class="fcard-media"><figure class="fduo vduo"><div class="fduo-pc"><div class="wy-pc"><div class="wy-pc-screen"><span class="fvid-wrap"><video class="fvid-video" src="img/webytt/feat/feat-orderops.mp4" poster="img/webytt/feat/feat-orderops.jpg" muted loop playsinline preload="none" aria-label="PCの動画：注文操作（声なし）"></video></span></div><img class="fvmark" src="img/hand-play.svg" alt="" aria-hidden="true" width="62" height="62"><div class="wy-pc-base" aria-hidden="true"></div></div></div><div class="fduo-sp"><div class="fd-phone"><span class="fvid-wrap"><video class="fvid-video" src="img/webytt/feat/feat-orderops-sp.mp4" poster="img/webytt/feat/feat-orderops-sp.jpg" muted loop playsinline preload="none" aria-label="スマホの動画：注文操作（声なし）"></video></span></div></div><figcaption class="fvid-cap">PCとスマホの動画　タップで拡大</figcaption></figure></div><div class="fcard-side"><fieldset class="fcol is-steps"><legend class="fsub">使い方</legend><ol class="fsteps"><li>エントリーして、ポジションを持つ</li><li>「注文操作」を開く（PCは右のパネル、スマホはチャートの下）</li><li>「トレイルライン」「建値設置」「1/2決済」「時間決済」から、使いたいものをオンにする</li><li>チャートに出た線を、置きたい価格まで動かす（「時間決済」は縦の線で、決済したい時刻まで左右に動かします）</li></ol></fieldset><fieldset class="fcol is-notes"><legend class="fsub">ポイント</legend><ul class="fnotes"><li>ポジションを持っているときに使う機能です（動画は、エントリーするところから始まります）</li><li>オンにすると「設置済み」と出て、チャートに線が出ます（条件付けと同じ線です）。価格が線に来て、SLが動いたり半分決済されたりすると、通知が届きます</li><li>チャートに「〇〇 注文操作ライン」の小さな画面が出るので、そこで価格を打ち直して「変更を確定」もできます</li></ul><details class="fnotes-more"><summary><span class="fnm-t">もっと見る（1）</span></summary><ul class="fnotes"><li><b>決済ラインを一括で動かす</b>：TPとSLをまとめて移動できます</li></ul></details></fieldset></div></div>
         </article>
         <div class="group-after"><div class="gnote"><span class="gnote-tag">ご注意</span><p><span class="gnote-big">取引ツールとPCが動いている間だけ働きます</span>シナリオや予約注文は、連携ツールを入れた取引ツールとPCが止まると動きません（cTrader Cloud版は、PCを閉じても動きます）。</p></div></div>
     </div>
@@ -2750,7 +2756,7 @@ function fvidLoopUI(video, wrap, withBar) {
   });
 })();
 </script>
-<script src="js/ytt-web-search.js?v=7839c034" defer></script>
+<script src="js/ytt-web-search.js?v=ceb84244" defer></script>
 <script>
 /* 手書き風のクレヨン線（ytt-web-setup.html のスクショの枠と同じ描き方）。build-guide.js がページの最後に入れる
    ・スクショ（.fduo.fimg-only > img）：画像を span.gframe で包み、グレーの線で囲む（線の形は画像ごとに固定＝リサイズしても同じ）

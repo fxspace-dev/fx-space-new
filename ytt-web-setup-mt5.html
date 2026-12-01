@@ -1457,6 +1457,7 @@
                     <tbody>
                         <tr><th>開く端末</th><td class="spec-val">スマホ（iPhone / Android）・PC のブラウザ</td><td class="spec-note">スマホは、Androidなら「インストール」、iPhoneなら「ホーム画面に追加」して使うのがおすすめ</td></tr>
                         <tr><th>取引ツール</th><td class="spec-val">MT4 / MT5 / cTrader / cTrader Cloud</td><td class="spec-note">Web版YTTとつなぐ連携ツールを入れます（1口座につき1つ）</td></tr>
+                        <tr><th>MT5のバージョン</th><td class="spec-val">build 6060 以降</td><td class="spec-note">古いときは、MT5の「ヘルプ」→「アップデートを確認」→「最新リリース情報」から更新します</td></tr>
                         <tr><th>利用中のPC</th><td class="spec-val">起動したまま</td><td class="spec-note">MT4 / MT5 / cTrader は、PCのスリープや終了で止まります。cTrader Cloud版はPCを閉じてもOK</td></tr>
                         <tr><th>通信環境</th><td class="spec-val">安定した高速インターネット回線</td><td class="spec-note"></td></tr>
                         <tr><th>使用可能者</th><td class="spec-val"><a href="https://discord.com/channels/1039824083208126474/1039824083208126476" target="_blank" rel="noopener">メンバーシップ or サブスク</a>加入者</td><td class="spec-note"></td></tr>
@@ -1715,7 +1716,7 @@
                     <p>解凍すると、取引ツールごとのフォルダが入っています。<b>MT5</b>のフォルダだけ使います。</p>
                     <figure class="gshot narrow"><img src="img/webytt/s09-folders-mt5.png" alt="解凍後のフォルダ cTrader / cTrader_cloud / MT4 / MT5（MT5のフォルダを使う）" loading="lazy"></figure>
                     <p>MT5フォルダの中身は次の2つです。</p>
-                    <figure class="gshot narrow"><img src="img/webytt/mt5/m5-04-files.png" alt="YTTWeb_MT5_○○.ex5 と YTTWeb_MT5_○○.dll" loading="lazy"></figure>
+                    <figure class="gshot narrow"><img src="img/webytt/mt5/m5-04-files-v3.png" width="602" height="90" alt="YTTWeb_MT5_○○.ex5 と YTTWeb_MT5_○○.dll" loading="lazy"></figure>
                     <div class="gtip">MT4フォルダにも似た名前の YTTWeb_MT4_○○.dll が入っていますが、これはMT4用です。<b>必ずMT5フォルダの中のもの</b>を使ってください。<br>解凍方法が分からない方は <a href="https://mainichi.doda.jp/article/2022/08/03/2098" target="_blank" rel="noopener">こちら</a></div>
                 </div>
             </div>
@@ -1738,7 +1739,7 @@
                 <div class="gstep-no">5</div>
                 <div class="gstep-body">
                     <p class="gstep-title">その中に「YTTWeb_MT5_○○.ex5」を移す（もしくはコピー＆ペーストする）</p>
-                    <figure class="gshot narrow"><img src="img/webytt/mt5/m5-08-ex5-v2.png" width="704" height="104" alt="MT5フォルダの中の YTTWeb_MT5_○○.ex5" loading="lazy"></figure>
+                    <figure class="gshot narrow"><img src="img/webytt/mt5/m5-08-ex5-v3.png" width="602" height="90" alt="MT5フォルダの中の YTTWeb_MT5_○○.ex5" loading="lazy"></figure>
                 </div>
             </div>
             <div class="gstep">
@@ -1752,7 +1753,7 @@
                 <div class="gstep-no">7</div>
                 <div class="gstep-body">
                     <p class="gstep-title">その中に「YTTWeb_MT5_○○.dll」を移す（もしくはコピー＆ペーストする）</p>
-                    <figure class="gshot narrow"><img src="img/webytt/mt5/m5-10-dll-v2.png" width="704" height="91" alt="MT5フォルダの中の YTTWeb_MT5_○○.dll" loading="lazy"></figure>
+                    <figure class="gshot narrow"><img src="img/webytt/mt5/m5-10-dll-v3.png" width="602" height="90" alt="MT5フォルダの中の YTTWeb_MT5_○○.dll" loading="lazy"></figure>
                 </div>
             </div>
             <div class="gstep">
@@ -1842,7 +1843,7 @@
                 <div class="gstep-no">6</div>
                 <div class="gstep-body">
                     <p class="gstep-title">「エキスパートアドバイザ(EA)」を開き、「YTTWeb_MT5_○○」を探す</p>
-                    <figure class="gshot narrow"><img src="img/webytt/mt5/m5-14-navigator.png" alt="ナビゲータのエキスパートアドバイザ(EA)にYTTWeb_MT5_○○が表示されている" loading="lazy"></figure>
+                    <figure class="gshot narrow"><img src="img/webytt/mt5/m5-14-navigator-v2.png" width="430" height="511" alt="ナビゲータのエキスパートアドバイザ(EA)にYTTWeb_MT5_○○が表示されている" loading="lazy"></figure>
                     <p>前の段階で Experts フォルダに入れた連携ツールが表示されます（名前は <b>YTTWeb_MT5_○○</b>）。</p>
                     <div class="gtip">表示されないときは「エキスパートアドバイザ(EA)」を右クリック →「更新」、またはMT5を再起動してください。</div>
                 </div>
@@ -1851,7 +1852,7 @@
                 <div class="gstep-no">7</div>
                 <div class="gstep-body">
                     <p class="gstep-title">「YTTWeb_MT5_○○」を右クリック →「チャートに追加」</p>
-                    <figure class="gshot narrow"><img src="img/webytt/mt5/m5-15-attach.png" alt="YTTWeb_MT5_○○を右クリックしてチャートに追加を選ぶ" loading="lazy"></figure>
+                    <figure class="gshot narrow"><img src="img/webytt/mt5/m5-15-attach-v2.png" width="401" height="668" alt="YTTWeb_MT5_○○を右クリックしてチャートに追加を選ぶ" loading="lazy"></figure>
                 </div>
             </div>
             <div class="gstep">
@@ -1873,7 +1874,7 @@
                 <div class="gstep-no">10</div>
                 <div class="gstep-body">
                     <p class="gstep-title">「インプット」タブで、認証コードなどを入力して「OK」</p>
-                    <figure class="gshot"><img src="img/webytt/mt5/m5-17-inputs.png" alt="インプットタブ。認証コードとサフィックスを入力してOKを押す" loading="lazy"></figure>
+                    <figure class="gshot"><img src="img/webytt/mt5/m5-17-inputs-v2.png" width="1209" height="808" alt="インプットタブ。認証コードとサフィックスを入力してOKを押す" loading="lazy"></figure>
                     <p>入力するのは<b>必須設定</b>の2つだけです。</p>
                     <table class="gtable">
                         <tr><th>認証コード（口座登録画面に表示されます）</th><td>STEP 1 で控えた<b>32文字の認証コード</b>を貼り付けます</td></tr>
@@ -2170,7 +2171,7 @@
             <summary><span class="ytt-faq-q">前のYTTのファイルは消したほうがいい？</span><span class="ytt-faq-chev" aria-hidden="true">▼</span></summary>
             <div class="ytt-faq-a"><p>残しておいても問題ありません。消すと、取引ツールが少し軽くなります。</p><p>MT4のYTTは、消さなくて大丈夫です。</p></div>
         </details>
-        <p style="font-size:0.8125rem;color:#6b7280;margin-top:1.25rem;text-align:left;">新しい連携ツールが配布されたときは、ファイルをダウンロードしてお使いの取引ツールの導入方法ページで「STEP 2」の手順をもう一度行ってください。古い連携ツール（1.01以前）は、安全のため動かなくなっています。</p>
+        <p style="font-size:0.8125rem;color:#6b7280;margin-top:1.25rem;text-align:left;">新しい連携ツールが配布されたときは、ファイルをダウンロードしてお使いの取引ツールの導入方法ページで「STEP 2」の手順をもう一度行ってください。古い連携ツール（1.07以前）は、安全のため動かなくなっています。</p>
     </div>
 </section>
 
@@ -2215,7 +2216,7 @@
                 <table class="ytt-spec-table">
                     <tbody>
                         <tr><th>口座</th><td class="spec-val">証券会社・口座タイプ・有効証拠金残高</td><td class="spec-note">Web版YTTで使用している口座番号も</td></tr>
-                        <tr><th>環境</th><td class="spec-val">OS（MacかWindows）・スマホの機種</td><td class="spec-note">連携ツールのバージョン（例：YTTWeb_MT5_1.07）</td></tr>
+                        <tr><th>環境</th><td class="spec-val">OS（MacかWindows）・スマホの機種</td><td class="spec-note">連携ツールのバージョン（例：YTTWeb_MT5_1.08）</td></tr>
                         <tr><th>内容</th><td class="spec-val">困っていることをできるだけ具体的に</td><td class="spec-note">症状発生時のスクショ、ターミナル→エキスパートタブのスクショ</td></tr>
                         <tr><th>※必須</th><td class="spec-val">エラーのコピー</td><td class="spec-note">エラーが出ていた場合、エキスパートタブに出ていたエラーの文字をコピーして貼り付け</td></tr>
                     </tbody>

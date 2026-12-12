@@ -1331,6 +1331,12 @@ details.ytt-faq[open] .ytt-faq-chev { transform: rotate(180deg); }
   .ytt-sp-hero .ytt-sp-hero-title .line-text wbr, .ytt-spec-header h2 wbr { display: none; }
   .ytt-spec-header h2 { font-size: clamp(1.25rem, 5.8vw, 1.4rem) !important; }
 }
+/* STEP 3：紹介者IDの数字（大きく見せてコピーできる） */
+.bh-refid { display: flex; align-items: center; flex-wrap: wrap; gap: 0.4rem 0.9rem; margin: 0.7rem 0 0; padding: 0.7rem 1rem; background: #fff; border: 1.5px solid #1e1b4b; border-radius: 8px; }
+.bh-refid-label { font-size: 0.85rem; font-weight: 700; color: #1e1b4b; }
+.bh-refid-num { font-size: 1.7rem; font-weight: 800; color: #3430b0; letter-spacing: 0.08em; line-height: 1.2; font-variant-numeric: tabular-nums; user-select: all; }
+.bh-refid-copy { margin-left: auto; min-height: 40px; padding: 0 1rem; background: #3430b0; color: #fff; border: 0; border-radius: 6px; font: inherit; font-size: 0.9rem; font-weight: 700; cursor: pointer; }
+.bh-refid-copy:hover { background: #1e1b4b; }
 </style>
 <script src="js/sp-heading-fit.js?v=20261024a" defer></script>
 </head>
@@ -1566,7 +1572,7 @@ details.ytt-faq[open] .ytt-faq-chev { transform: rotate(180deg); }
             <div class="gstep">
                 <div class="gstep-no">2</div>
                 <div class="gstep-body">
-                    <p class="gstep-title">口座の種類から「Bonus Hunter」を選ぶ</p>
+                    <p class="gstep-title">「ボーナス口座」のタブを開いて「Bonus Hunter」を選ぶ</p>
                 </div>
             </div>
             <div class="gstep">
@@ -1574,6 +1580,13 @@ details.ytt-faq[open] .ytt-faq-chev { transform: rotate(180deg); }
                 <div class="gstep-body">
                     <p class="gstep-title">取引ツール（MT4かMT5）を選び、パスワードを決めて「口座を開設」</p>
                     <p>口座通貨は「JPY」を選びます。パスワードは取引ツールへのログインに使うので、控えておいてください。</p>
+                    <p class="gnote">「口座を開設」の上にある「紹介者IDまたはキャンペーンID」の欄に、この数字を入れて「追加」を押してください</p>
+                    <div class="bh-refid">
+                        <span class="bh-refid-label">紹介者ID</span>
+                        <span class="bh-refid-num">30443481</span>
+                        <button type="button" class="bh-refid-copy" data-copy="30443481">コピー</button>
+                    </div>
+                    <p>すでに<wbr><span class="nw">「30443481」</span><wbr>か<wbr><span class="nw">「fxspaceysg」</span><wbr>が入っていれば、そのままで大丈夫です</p>
                 </div>
             </div>
             <div class="gstep">
@@ -1710,6 +1723,23 @@ details.ytt-faq[open] .ytt-faq-chev { transform: rotate(180deg); }
 
 <script>
 (function(){
+  // ---- STEP 3：紹介者IDのコピー ----
+  document.querySelectorAll('.bh-refid-copy').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var text = b.getAttribute('data-copy');
+      var done = function () { b.textContent = 'コピーしました'; setTimeout(function () { b.textContent = 'コピー'; }, 2000); };
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(text).then(done, function () { fallback(); });
+      } else { fallback(); }
+      function fallback() {
+        var t = document.createElement('textarea'); t.value = text; t.style.position = 'fixed'; t.style.opacity = '0';
+        document.body.appendChild(t); t.select();
+        try { document.execCommand('copy'); done(); } catch (e) {}
+        document.body.removeChild(t);
+      }
+    });
+  });
+
   // ---- STEP 4：MT4 / MT5 の画面切り替え ----
   var step4 = document.getElementById('h-step4');
   if (step4) step4.querySelectorAll('.os-switch [data-show]').forEach(function (b) {

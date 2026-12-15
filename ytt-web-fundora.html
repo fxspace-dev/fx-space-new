@@ -1142,10 +1142,16 @@
     .fd-fork-card { background: #fff; border: 1.5px solid #e5e7eb; border-top: 4px solid #4f46e5; border-radius: 14px; padding: 1rem 1.1rem 1.1rem; min-width: 0; display: flex; flex-direction: column; }
     .fd-fork-head { display: flex; align-items: center; gap: 0.5rem; margin: 0 0 0.6rem; font-size: 1rem; font-weight: 900; color: #1e1b4b; }
     .fd-fork-head img { width: 28px; height: 28px; object-fit: contain; }
-    .fd-fork-card ol { margin: 0 0 0.8rem; padding-left: 1.3rem; font-size: 0.85rem; color: #374151; line-height: 1.75; }
+    .fd-fork-card ol { margin: 0 0 0.3rem; padding-left: 1.3rem; font-size: 0.85rem; color: #374151; line-height: 1.75; }
     .fd-fork-card li + li { margin-top: 0.3rem; }
-    @media (min-width: 600px) { .fd-fork-card .nw { white-space: nowrap; } }
-    .fd-fork-link { margin-top: auto; font-size: 0.8125rem; font-weight: 800; color: #4f46e5; text-decoration: underline; text-underline-offset: 3px; }
+    .nw { white-space: nowrap; display: inline-block; }
+    .gshot.only-sp { display: none; }
+    @media (max-width: 600px) { .gshot.only-pc { display: none; } .gshot.only-sp { display: block; } }
+    .fd-fork-link { margin-top: auto; display: inline-block; padding: 0.8rem 0 0.45rem; font-size: 0.8125rem; font-weight: 800; color: #4f46e5; text-decoration: underline; text-underline-offset: 3px; }
+    .fd-fork-link + .fd-fork-link { margin-top: 0; padding-top: 0.75rem; }
+    /* 文中のリンクは導入方法ページと同じ青に（ブラウザ標準の青のままだったため） */
+    section p a:not([class]), section li a:not([class]) { color: #2563eb; text-decoration: underline; text-underline-offset: 2px; }
+    .fd-mail-subject { margin: 0.5rem 0 0; padding: 0.55rem 0.8rem; background: #f3f4f6; border-radius: 8px; font-size: 0.8125rem; font-weight: 700; color: #1e1b4b; line-height: 1.6; overflow-wrap: anywhere; }
     .fd-ct-title { max-width: 720px; margin: 0 auto 0.6rem; display: flex; align-items: center; gap: 0.45rem; font-size: 0.95rem; font-weight: 900; color: #1e1b4b; }
     .fd-ct-title img { width: 22px; height: 22px; object-fit: contain; }
     @media (max-width: 640px) {
@@ -1164,10 +1170,9 @@
   ・作りは ytt-web-fintokei.html と同じ（head の <style> もそのまま）
   ・画像は 2026-09-13 に airiさんが撮影したもの。airiさんは以前にFundoraで購入したことがあるため、
     支払い画面（Shopify）の請求先住所は入力済みの内容を消し、空の欄の表示にしている（「住所を保存しました」の欄も取った）
-  ・購入後（メール・ダッシュボード・cTraderのパスワード設定）は実際に購入していないので画像なし。次の説明を元に書いている
-    https://adplan7.co.jp/media/fundora/ （2026-07-23更新：購入後にログイン情報がメールで届く）
-    https://teri-fx.com/propfirm/fundora （2026-08-21：ダッシュボードのID・パスワードのメールと、cTraderのメールが届く）
-    https://ameblo.jp/garacoin/entry-12891511812.html （cTraderのメールの「ログイン」からパスワード設定）
+  ・購入後（メール・ダッシュボード・cTraderのパスワード設定）は実際に購入していないので画像なし。Fundora公式ガイドを元に書いている（2026-12-15確認）
+    https://fundora-trading.com/blog/ctrader-starting-guide （ダッシュボードは購入時のメールアドレスで自分でアカウント登録。cTraderはメール件名「[ACTION REQUIRED] cTrader ID account created. Log in to your platform」の「Log in」からパスワード設定。同じメールでcTrader登録済みならメールは来ない）
+    https://fundora-trading.com/blog/mt5-starting-guide-for-fundora （MT5のログイン情報はダッシュボードの「評価・口座の詳細」）
   ・クーポンは案内しない（airiさん：なし）
   ・プロップファームの説明は「会社の資金でトレード」と書かない（デモ口座での成績に応じた報酬）
 ====================================================================
@@ -1249,7 +1254,8 @@
                 <div class="gstep-body">
                     <p class="gstep-title">Fundoraのサイトを開いて「評価プログラムを始める」</p>
                     <div class="gstep-btn"><a href="https://partners.fundora-trading.com/click?campaign_id=1&amp;ref_id=10" class="btn-sq-blue" target="_blank" rel="noopener">Fundoraのサイトを開く</a></div>
-                    <figure class="gshot"><img src="img/webytt/fundora/d-01-top-v3.jpg" alt="Fundoraのサイト。右上とページ内の評価プログラムを始めるボタン" width="1293" height="787" loading="lazy"></figure>
+                    <figure class="gshot only-pc"><img src="img/webytt/fundora/d-01-top-v3.jpg" alt="Fundoraのサイト。右上とページ内の評価プログラムを始めるボタン" width="1293" height="787" loading="lazy"></figure>
+                    <figure class="gshot only-sp"><img src="img/webytt/fundora/d-01-top-v3-sp.jpg" alt="Fundoraのサイトの右上とページ内にある、評価プログラムを始めるボタン" width="563" height="228" loading="lazy"></figure>
                 </div>
             </div>
             <div class="gstep">
@@ -1257,7 +1263,7 @@
                 <div class="gstep-body">
                     <p class="gstep-title">取引ツール（MT5かcTrader）と「JPY口座」を選び、プランを選ぶ</p>
                     <figure class="gshot mid"><img src="img/webytt/fundora/d-02-plan-v2.png" alt="プランを選択して購入する画面。取引プラットフォームでMetaTrader 5かcTraderを選び、JPY口座を選び、Entry・Lite・Growth・Standard・Professional・Masterからプランを選ぶ" width="1012" height="705" loading="lazy"></figure>
-                    <p>プランによって、価格と<b>初期仮想残高</b>（デモ口座の資金の大きさ）が違います。「ルール詳細を見る」で、プランのルールを確認できます。</p>
+                    <p>プランによって、価格と<b>初期仮想残高</b><span class="nw">（デモ口座の資金の大きさ）</span>が違います。「ルール詳細を見る」で、プランのルールを確認できます。</p>
                     <p>取引ツールは<b>MT5</b>と<b>cTrader</b>のどちらを選んでも、Web版YTTを使えます。使い慣れている方を選んでください。</p>
                     <p class="gnote">MT5では今のところ、日経225（JP225）・ダウ（US30）・ナスダック（USTEC）・S&amp;P500（US500）・WTIなどを取引できません（<a href="https://fundora-trading.com/news/fundora-mt5-introduction-announcement" target="_blank" rel="noopener">2026年12月14日のFundoraのお知らせ</a>より）。これらを取引したい方は、cTraderを選んでください。どの銘柄を取引できるかは、<a href="https://fundora-trading.com/blog/fundora-tradable-instruments-list" target="_blank" rel="noopener">Fundoraの取引可能銘柄一覧</a>で確認できます。</p>
                 </div>
@@ -1267,7 +1273,7 @@
                 <div class="gstep-body">
                     <p class="gstep-title">同意にチェックを入れて「お支払い画面へ」</p>
                     <figure class="gshot mid"><img src="img/webytt/fundora/d-03-agree-v2.png" alt="お支払い方法の下で、利用規約およびプライバシーポリシーに同意しますにチェックを入れて、お支払い画面へを押す" width="892" height="905" loading="lazy"></figure>
-                    <p>支払いは、クレジットカード（PayPalも使えます）か、国内の銀行振込です。</p>
+                    <p>支払いは、クレジットカードか、国内の銀行振込です。</p>
                 </div>
             </div>
         </div>
@@ -1296,7 +1302,7 @@
                 <div class="gstep-body">
                     <p class="gstep-title">メールアドレスを入力し、支払い方法を選んで入力する</p>
                     <figure class="gshot mid"><img src="img/webytt/fundora/d-04-contact.png" alt="支払い画面。連絡先にメールアドレスを入力し、クレジットカード・PayPal・銀行振込から支払い方法を選ぶ" loading="lazy"></figure>
-                    <p>ここで入力したメールアドレスに、購入後のお知らせやログイン情報が届きます。</p>
+                    <p>ここで入力したメールアドレスに、購入後のお知らせやcTraderの案内が届きます。Fundoraのダッシュボード（会員ページ）の登録にも、このメールアドレスを使います。</p>
                     <div class="gtip">右上の「ログイン」は押さなくて大丈夫です。メールアドレスによっては、確認のための数字（コード）がメールで届き、入力を求められることがあります。そのときは、届いた数字を入力してください。</div>
                 </div>
             </div>
@@ -1335,8 +1341,8 @@
                 <div class="fd-fork-card">
                     <p class="fd-fork-head"><img src="img/webytt/rec/icon-mt.png" alt="" width="28" height="28">MT5を選んだ方</p>
                     <ol>
-                        <li>Fundoraのダッシュボードで、MT5の口座の<span class="nw">「評価・口座の詳細」</span>を開く</li>
-                        <li>MT5の<span class="nw">「ログイン」</span><span class="nw">「サーバー」</span><span class="nw">「マスターパスワード」</span>を確認する</li>
+                        <li>Fundoraのダッシュボードに、購入したときのメールアドレスで<a href="https://dashboard.fundora-trading.com/signup" target="_blank" rel="noopener">アカウント登録</a>してログインする</li>
+                        <li>ダッシュボードで、MT5の口座の<span class="nw">「評価・口座の詳細」</span>を開き、<span class="nw">「ログイン」</span><span class="nw">「サーバー」</span><span class="nw">「マスターパスワード」</span>を確認する</li>
                         <li>導入方法ページの<span class="nw">「事前準備」</span>で、MT5にログインする</li>
                     </ol>
                     <a class="fd-fork-link" href="https://fundora-trading.com/blog/mt5-starting-guide-for-fundora" target="_blank" rel="noopener">Fundora公式のMT5スターティングガイド</a>
@@ -1344,11 +1350,12 @@
                 <div class="fd-fork-card">
                     <p class="fd-fork-head"><img src="img/webytt/rec/icon-ctrader.png" alt="" width="28" height="28">cTraderを選んだ方</p>
                     <ol>
-                        <li>Fundoraから届くメールを確認する</li>
-                        <li>メールの<span class="nw">「ログイン」</span>から、cTraderのパスワードを決める</li>
+                        <li>Fundoraから届く、cTraderのメールを確認する</li>
+                        <li>メールの<span class="nw">「Log in」</span>から、cTraderのパスワードを決める</li>
                         <li>導入方法ページの<span class="nw">「事前準備」</span>で、cTraderにログインする</li>
                     </ol>
                     <a class="fd-fork-link" href="#d-ct">下のくわしい手順を見る</a>
+                    <a class="fd-fork-link fd-fork-link--sub" href="https://fundora-trading.com/blog/ctrader-starting-guide" target="_blank" rel="noopener">Fundora公式のcTraderスターティングガイド</a>
                 </div>
             </div>
         </div>
@@ -1357,16 +1364,18 @@
             <div class="gstep">
                 <div class="gstep-no">1</div>
                 <div class="gstep-body">
-                    <p class="gstep-title">Fundoraから届くメールを確認する</p>
-                    <p>購入が終わると、STEP 2 で入力したメールアドレスに、Fundoraからメールが届きます。会員ページ（ダッシュボード）にログインするための情報や、cTraderの口座の情報が書かれています。</p>
-                    <p>ログイン情報のメールは、届くまで少し時間がかかることがあります。見つからないときは、迷惑メールのフォルダも確認してください。</p>
+                    <p class="gstep-title">Fundoraから届く、cTraderのメールを確認する</p>
+                    <p>購入が終わると、STEP 2 で入力したメールアドレスに、次の件名のcTraderのメールが届きます。</p>
+                    <p class="fd-mail-subject">[ACTION REQUIRED] cTrader ID account created. Log in to your platform</p>
+                    <p>届くまで少し時間がかかることがあります。見つからないときは、迷惑メールのフォルダも確認してください。</p>
+                    <p class="gnote">前に同じメールアドレスでcTraderに登録したことがある方には、このメールは届きません。そのときは手順2をとばして、前に決めたパスワードでログインしてください。</p>
                 </div>
             </div>
             <div class="gstep">
                 <div class="gstep-no">2</div>
                 <div class="gstep-body">
-                    <p class="gstep-title">cTraderのメールの「ログイン」から、cTraderのパスワードを決める</p>
-                    <p>cTraderについてのメールの「ログイン」を押すと、cTraderのパスワードを設定する画面が出ます。新しいパスワードを決めてください。</p>
+                    <p class="gstep-title">メールの「Log in」から、cTraderのパスワードを決める</p>
+                    <p>メールの「Log in」ボタンを押すと、cTraderのパスワードを設定する画面が出ます。新しいパスワードを決めてください。</p>
                     <p class="gnote">ここで決めたパスワードは、cTraderにログインするときに使います。忘れないように控えておいてください。</p>
                 </div>
             </div>
@@ -1374,8 +1383,9 @@
                 <div class="gstep-no">3</div>
                 <div class="gstep-body">
                     <p class="gstep-title">cTraderにログインする</p>
-                    <p>cTraderには、メールアドレス（またはメールに書かれたcTrader ID）と、手順2で決めたパスワードでログインします。</p>
+                    <p>cTraderには、購入したときのメールアドレスと、手順2で決めたパスワードでログインします。</p>
                     <p>cTraderのダウンロードとログインは、このあと導入方法ページの「事前準備」で行います。</p>
+                    <p>評価の進み具合は、Fundoraのダッシュボードで見られます。ダッシュボードは、購入したときのメールアドレスで<a href="https://dashboard.fundora-trading.com/signup" target="_blank" rel="noopener">アカウント登録</a>して使います。cTraderのパスワードとは別のパスワードです。くわしくは<a href="https://fundora-trading.com/blog/ctrader-starting-guide" target="_blank" rel="noopener">Fundora公式のcTraderスターティングガイド</a>を見てください。</p>
                 </div>
             </div>
         </div>
@@ -1617,6 +1627,7 @@
 <!-- BudouX — 日本語の文節改行（全ページ共通・同梱版。js/budoux-init.js を参照） -->
 <script src="js/budoux-ja.min.js?v=20260907a" defer></script>
 <script src="js/budoux-init.js?v=20260907a" defer></script>
+<script src="js/ytt-kinsoku.js?v=20261215a" defer></script>
 <script>
 /* タイトル下の波線（YTT特設ページと同じ）：2行のうち長い方の行の幅を --wave-w に入れる。
    元の画像の縦横比（1850×232）で、文字の大きさの1.01倍の高さにしたときの幅より短くはしない */

@@ -6,7 +6,7 @@
     <title>Fundoraをはじめる — FX SPACE</title>
     <link rel="icon" type="image/png" href="icon.png">
     <meta property="og:title" content="Fundoraをはじめる — FX SPACE">
-    <meta property="og:description" content="Web版YTTで使うFundoraのcTrader口座を用意する手順。プランの選び方・支払い・ログイン情報の確認まで、画像つきで案内します。">
+    <meta property="og:description" content="Web版YTTで使うFundoraの口座（MT5またはcTrader）を用意する手順。プランの選び方・支払い・ログイン情報の確認まで、画像つきで案内します。">
     <meta property="og:image" content="https://fx-space.com/intro/img/og-webytt-setup.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
@@ -1133,6 +1133,25 @@
   .ytt-sp-hero .ytt-sp-hero-title .line-text wbr, .ytt-spec-header h2 wbr { display: none; }
   .ytt-spec-header h2 { font-size: clamp(1.25rem, 5.8vw, 1.4rem) !important; }
 }
+
+    /* FundoraのMT5対応（2026-12-15）：STEP 3 の上に、MT5を選んだ人への案内 */
+    .fd-fork { max-width: 760px; margin: 0 auto 1.75rem; text-align: center; }
+    .fd-fork-top { display: inline-block; margin: 0; padding: 0.5rem 1.1rem; background: #1e1b4b; color: #fff; border-radius: 999px; font-size: 0.875rem; font-weight: 800; line-height: 1.5; }
+    .fd-fork-grid { position: relative; display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; padding-top: 1.5rem; text-align: left; }
+    .fd-fork-grid::before { content: ""; position: absolute; top: 0; left: 25%; right: 25%; height: 1.5rem; border: 2px solid #a5b4fc; border-bottom: none; border-radius: 14px 14px 0 0; }
+    .fd-fork-card { background: #fff; border: 1.5px solid #e5e7eb; border-top: 4px solid #4f46e5; border-radius: 14px; padding: 1rem 1.1rem 1.1rem; min-width: 0; display: flex; flex-direction: column; }
+    .fd-fork-head { display: flex; align-items: center; gap: 0.5rem; margin: 0 0 0.6rem; font-size: 1rem; font-weight: 900; color: #1e1b4b; }
+    .fd-fork-head img { width: 28px; height: 28px; object-fit: contain; }
+    .fd-fork-card ol { margin: 0 0 0.8rem; padding-left: 1.3rem; font-size: 0.85rem; color: #374151; line-height: 1.75; }
+    .fd-fork-card li + li { margin-top: 0.3rem; }
+    @media (min-width: 600px) { .fd-fork-card .nw { white-space: nowrap; } }
+    .fd-fork-link { margin-top: auto; font-size: 0.8125rem; font-weight: 800; color: #4f46e5; text-decoration: underline; text-underline-offset: 3px; }
+    .fd-ct-title { max-width: 720px; margin: 0 auto 0.6rem; display: flex; align-items: center; gap: 0.45rem; font-size: 0.95rem; font-weight: 900; color: #1e1b4b; }
+    .fd-ct-title img { width: 22px; height: 22px; object-fit: contain; }
+    @media (max-width: 640px) {
+        .fd-fork-grid { grid-template-columns: 1fr; padding-top: 0.9rem; }
+        .fd-fork-grid::before { display: none; }
+    }
 </style>
 <script src="js/sp-heading-fit.js?v=20261024a" defer></script>
 </head>
@@ -1141,7 +1160,7 @@
 <!--
 ====================================================================
   Fundoraをはじめる  ytt-web-fundora.html
-  ・導入方法ページ（MT4 / MT5 / cTrader）の「取引口座をお持ちでない方へ」の Fundora から案内（FundoraはcTraderのみ）
+  ・導入方法ページ（MT4 / MT5 / cTrader）の「取引口座をお持ちでない方へ」の Fundora から案内（Fundoraは2026-12-14からMT5にも対応。購入時にMT5かcTraderを選ぶ。安田さん：FundoraのMT5でもWeb版YTTは使えると言ってよい＝Slack 12/14）
   ・作りは ytt-web-fintokei.html と同じ（head の <style> もそのまま）
   ・画像は 2026-09-13 に airiさんが撮影したもの。airiさんは以前にFundoraで購入したことがあるため、
     支払い画面（Shopify）の請求先住所は入力済みの内容を消し、空の欄の表示にしている（「住所を保存しました」の欄も取った）
@@ -1179,7 +1198,7 @@
     </h1>
     <p class="ytt-sp-hero-lead">
         Fundoraは、テストに合格すると、デモ口座での成績に応じて報酬を受け取れる日本のプロップファームです。<br>
-        Web版YTTは、FundoraのcTraderで使えます。
+        Web版YTTは、FundoraのMT5でもcTraderでも使えます。
     </p>
 </section>
 
@@ -1201,9 +1220,9 @@
             <p>上から順番に進めてください。</p>
         </div>
         <div class="ytt-add-grid flow3">
-            <a class="ytt-add-card" href="#d-step1"><img class="flow-num" src="img/crayon-1.png" alt="1"><h3>プランを選ぶ</h3><p>JPY口座とプランを選び、お支払い画面へ進む</p></a>
+            <a class="ytt-add-card" href="#d-step1"><img class="flow-num" src="img/crayon-1.png" alt="1"><h3>プランを選ぶ</h3><p>取引ツール・JPY口座・プランを選び、お支払い画面へ進む</p></a>
             <a class="ytt-add-card" href="#d-step2"><img class="flow-num" src="img/crayon-2.png" alt="2"><h3>支払う</h3><p>メールアドレス・支払い方法・請求先住所を入力して支払う</p></a>
-            <a class="ytt-add-card" href="#d-step3"><img class="flow-num" src="img/crayon-3.png" alt="3"><h3>ログイン情報の確認</h3><p>届いたメールで、cTraderのパスワードを決める</p></a>
+            <a class="ytt-add-card" href="#d-step3"><img class="flow-num" src="img/crayon-3.png" alt="3"><h3>ログイン情報の確認</h3><p>届いたメールやダッシュボードで、取引ツールのログイン情報を確認する</p></a>
         </div>
     </div>
 </section>
@@ -1228,25 +1247,27 @@
             <div class="gstep">
                 <div class="gstep-no">1</div>
                 <div class="gstep-body">
-                    <p class="gstep-title">Fundoraのサイトを開いて「今すぐチャレンジ」</p>
+                    <p class="gstep-title">Fundoraのサイトを開いて「評価プログラムを始める」</p>
                     <div class="gstep-btn"><a href="https://partners.fundora-trading.com/click?campaign_id=1&amp;ref_id=10" class="btn-sq-blue" target="_blank" rel="noopener">Fundoraのサイトを開く</a></div>
-                    <figure class="gshot"><img src="img/webytt/fundora/d-01-top.jpg" alt="Fundoraのサイト。右上とページ内の今すぐチャレンジボタン" loading="lazy"></figure>
+                    <figure class="gshot"><img src="img/webytt/fundora/d-01-top-v3.jpg" alt="Fundoraのサイト。右上とページ内の評価プログラムを始めるボタン" width="1293" height="787" loading="lazy"></figure>
                 </div>
             </div>
             <div class="gstep">
                 <div class="gstep-no">2</div>
                 <div class="gstep-body">
-                    <p class="gstep-title">「JPY口座」を選び、プランを選ぶ</p>
-                    <figure class="gshot mid"><img src="img/webytt/fundora/d-02-plan.png" alt="プランを選択して購入する画面。JPY口座を選び、Entry・Lite・Growth・Standard・Professional・Masterからプランを選ぶ" loading="lazy"></figure>
+                    <p class="gstep-title">取引ツール（MT5かcTrader）と「JPY口座」を選び、プランを選ぶ</p>
+                    <figure class="gshot mid"><img src="img/webytt/fundora/d-02-plan-v2.png" alt="プランを選択して購入する画面。取引プラットフォームでMetaTrader 5かcTraderを選び、JPY口座を選び、Entry・Lite・Growth・Standard・Professional・Masterからプランを選ぶ" width="1012" height="705" loading="lazy"></figure>
                     <p>プランによって、価格と<b>初期仮想残高</b>（デモ口座の資金の大きさ）が違います。「ルール詳細を見る」で、プランのルールを確認できます。</p>
+                    <p>取引ツールは<b>MT5</b>と<b>cTrader</b>のどちらを選んでも、Web版YTTを使えます。使い慣れている方を選んでください。</p>
+                    <p class="gnote">MT5では今のところ、日経225（JP225）・ダウ（US30）・ナスダック（USTEC）・S&amp;P500（US500）・WTIなどを取引できません（<a href="https://fundora-trading.com/news/fundora-mt5-introduction-announcement" target="_blank" rel="noopener">2026年12月14日のFundoraのお知らせ</a>より）。これらを取引したい方は、cTraderを選んでください。どの銘柄を取引できるかは、<a href="https://fundora-trading.com/blog/fundora-tradable-instruments-list" target="_blank" rel="noopener">Fundoraの取引可能銘柄一覧</a>で確認できます。</p>
                 </div>
             </div>
             <div class="gstep">
                 <div class="gstep-no">3</div>
                 <div class="gstep-body">
                     <p class="gstep-title">同意にチェックを入れて「お支払い画面へ」</p>
-                    <figure class="gshot mid"><img src="img/webytt/fundora/d-03-agree.png" alt="お支払い方法の説明の下で、利用規約およびプライバシーポリシーに同意にチェックを入れて、お支払い画面へ" loading="lazy"></figure>
-                    <p>支払いは、クレジットカード（Apple Pay・Google Pay・PayPalも使えます）か、銀行振込です。</p>
+                    <figure class="gshot mid"><img src="img/webytt/fundora/d-03-agree-v2.png" alt="お支払い方法の下で、利用規約およびプライバシーポリシーに同意しますにチェックを入れて、お支払い画面へを押す" width="892" height="905" loading="lazy"></figure>
+                    <p>支払いは、クレジットカード（PayPalも使えます）か、国内の銀行振込です。</p>
                 </div>
             </div>
         </div>
@@ -1308,6 +1329,30 @@
                 </div>
             </div>
         </div>
+        <div class="fd-fork">
+            <p class="fd-fork-top">購入のときに選んだ取引ツールで、ここから先が分かれます</p>
+            <div class="fd-fork-grid">
+                <div class="fd-fork-card">
+                    <p class="fd-fork-head"><img src="img/webytt/rec/icon-mt.png" alt="" width="28" height="28">MT5を選んだ方</p>
+                    <ol>
+                        <li>Fundoraのダッシュボードで、MT5の口座の<span class="nw">「評価・口座の詳細」</span>を開く</li>
+                        <li>MT5の<span class="nw">「ログイン」</span><span class="nw">「サーバー」</span><span class="nw">「マスターパスワード」</span>を確認する</li>
+                        <li>導入方法ページの<span class="nw">「事前準備」</span>で、MT5にログインする</li>
+                    </ol>
+                    <a class="fd-fork-link" href="https://fundora-trading.com/blog/mt5-starting-guide-for-fundora" target="_blank" rel="noopener">Fundora公式のMT5スターティングガイド</a>
+                </div>
+                <div class="fd-fork-card">
+                    <p class="fd-fork-head"><img src="img/webytt/rec/icon-ctrader.png" alt="" width="28" height="28">cTraderを選んだ方</p>
+                    <ol>
+                        <li>Fundoraから届くメールを確認する</li>
+                        <li>メールの<span class="nw">「ログイン」</span>から、cTraderのパスワードを決める</li>
+                        <li>導入方法ページの<span class="nw">「事前準備」</span>で、cTraderにログインする</li>
+                    </ol>
+                    <a class="fd-fork-link" href="#d-ct">下のくわしい手順を見る</a>
+                </div>
+            </div>
+        </div>
+        <p class="fd-ct-title" id="d-ct"><img src="img/webytt/rec/icon-ctrader.png" alt="" width="22" height="22">cTraderを選んだ方の手順</p>
         <div class="guide-card">
             <div class="gstep">
                 <div class="gstep-no">1</div>
@@ -1352,9 +1397,10 @@
                     <img src="img/wave-orange.png" alt="" style="display:block;width:100%;height:clamp(14px,3vw,22px);object-fit:fill;margin:0.1rem 0 0.5rem;">
                 </div>
             </div>
-            <p>cTraderの導入方法ページに進んでください。<br>cTraderへのログインは、導入方法ページの「事前準備」で説明しています。</p>
+            <p>購入のときに選んだ取引ツールの導入方法ページに進んでください。<br>取引ツールへのログインは、導入方法ページの「事前準備」で説明しています。</p>
         </div>
         <div class="next-btns">
+            <a class="btn-sq-blue" href="ytt-web-setup-mt5.html?tool=mt5">MT5の導入方法へ</a>
             <a class="btn-sq-blue" href="ytt-web-setup-ctrader.html?tool=ctrader">cTraderの導入方法へ</a>
         </div>
     </div>

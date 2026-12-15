@@ -434,6 +434,12 @@
         .ytt-faq-a { padding: 0 1.25rem 1.25rem; font-size: 0.8125rem; color: #4b5563; line-height: 1.85; border-top: 1px dashed #e5e7eb; }
         .ytt-faq-a p { margin: 0.75rem 0 0; }
         .ytt-faq-a a { color: #2563eb; text-decoration: underline; text-underline-offset: 2px; }
+        .fd-first { margin-top: 0.9rem; }
+        .fd-first-q { text-align: left; }
+        .fd-first-step { display: flex; gap: 0.5rem; align-items: flex-start; font-weight: 800; color: #1e1b4b; }
+        .fd-first-step b { flex-shrink: 0; width: 1.4rem; height: 1.4rem; border-radius: 50%; background: #4f46e5; color: #fff; font-size: 0.75rem; display: inline-flex; align-items: center; justify-content: center; margin-top: 0.15rem; }
+        .fd-first-step span { min-width: 0; }
+        @media (min-width: 600px) { .fd-first .nw { white-space: nowrap; } }
         /* サポート窓口 */
         .ytt-support-card { text-align: center; }
         .ytt-support-card h3 { justify-content: center; }
@@ -1534,7 +1540,7 @@
                     <div class="rec-logo"><img class="lg-fundora" src="img/webytt/rec/fundora.png" alt="Fundora" width="400" height="98" loading="lazy"></div>
                     <ul class="rec-tools" aria-label="使える取引ツール">
                         <li class="rec-tool is-off"><img src="img/webytt/rec/icon-mt.png" alt="" width="20" height="20">MT4<span class="rec-vh">（使えません）</span></li>
-                        <li class="rec-tool is-off"><img src="img/webytt/rec/icon-mt.png" alt="" width="20" height="20">MT5<span class="rec-vh">（使えません）</span></li>
+                        <li class="rec-tool is-on"><img src="img/webytt/rec/icon-mt.png" alt="" width="20" height="20">MT5</li>
                         <li class="rec-tool is-on"><img src="img/webytt/rec/icon-ctrader.png" alt="" width="20" height="20">cTrader</li>
                     </ul>
                     <div class="rec-btns">
@@ -1607,6 +1613,19 @@
                 <div class="gstep-body">
                     <p class="gstep-title">MT5左上の「ファイル」→「取引口座にログイン」</p>
                     <figure class="gshot narrow"><img src="img/webytt/mt5/m5-01-file-login.png" alt="ファイルメニューから取引口座にログインを選ぶ" loading="lazy"></figure>
+                    <details class="ytt-faq fd-first">
+                        <summary><span class="fd-first-q">Fundoraの口座ではじめてログインする方は、こちらの手順</span><span class="ytt-faq-chev" aria-hidden="true">▼</span></summary>
+                        <div class="ytt-faq-a">
+                            <p>はじめてのときは、MT5にFundoraのサーバーがまだ入っていないので、「取引口座にログイン」ではなく「口座を開く」から進みます。</p>
+                            <p class="fd-first-step"><b>1</b><span>「ファイル」→「口座を開く」</span></p>
+                            <figure class="gshot narrow"><img src="img/webytt/mt5/m5-fd-01-open.png" alt="ファイルメニューから口座を開くを選ぶ" width="417" height="693" loading="lazy"></figure>
+                            <p class="fd-first-step"><b>2</b><span>検索欄に<span class="nw">「Fundora」</span>と入れて<span class="nw">「会社を探す」</span>→<span class="nw">「Fundora Ltd.」</span>を選んで<span class="nw">「次へ」</span></span></p>
+                            <figure class="gshot"><img src="img/webytt/mt5/m5-fd-02-company.png" alt="会社一覧の画面。検索欄にFundoraと入れて会社を探すを押し、Fundora Ltd.を選んで次へ" width="935" height="807" loading="lazy"></figure>
+                            <p class="fd-first-step"><b>3</b><span>「既存の取引口座と接続する」を選び、Fundoraのダッシュボードの<span class="nw">「ログイン」</span>と<span class="nw">「マスターパスワード」</span>を入れて<span class="nw">「完了」</span></span></p>
+                            <figure class="gshot"><img src="img/webytt/mt5/m5-fd-03-connect.png" alt="既存の取引口座と接続するを選び、ログインIDとパスワードを入れて完了。サーバはFundora-Server" width="935" height="807" loading="lazy"></figure>
+                            <p>サーバは、はじめから「Fundora-Server」が入っています。2回目からは、上の「取引口座にログイン」で入れます。くわしくは<a href="https://fundora-trading.com/blog/mt5-starting-guide-for-fundora" target="_blank" rel="noopener">Fundora公式のMT5スターティングガイド</a>を見てください。</p>
+                        </div>
+                    </details>
                 </div>
             </div>
             <div class="gstep">
